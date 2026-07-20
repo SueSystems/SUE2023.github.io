@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Moved to New Portfolio</title>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+    <!-- Instant fallback redirect to main new GitHub Pages site -->
+    <meta http-equiv="refresh" content="0; url=https://suesystems.github.io/">
+    <script>
+        // Dynamically preserves the path (e.g., /LandingPage/) during redirect
+        var newBase = "https://suesystems.github.io";
+        window.location.replace(newBase + window.location.pathname + window.location.search + window.location.hash);
+    </script>
 </head>
 <body>
-    <h1>I've moved!</h1>
-    <p>Find my new portfolio at <a href="https://github.com/SueSystems">MyNewLink</a>.</p>
+    <p>Redirecting to <a id="redirect-link" href="https://suesystems.github.io/">suesystems.github.io</a>...</p>
+    <script>
+        document.getElementById("redirect-link").href = newBase + window.location.pathname;
+    </script>
 </body>
 </html>
